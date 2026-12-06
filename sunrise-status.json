@@ -1,9 +1,9 @@
 {
-  "serviceDate": "2026-12-06",
-  "departureTime": "05:40",
+  "serviceDate": "2026-12-07",
+  "departureTime": "05:50",
   "returnTime": "07:30",
   "sunriseTime": "06:50",
-  "updatedAt": "2026-12-06T01:30+08:00",
-  "checkedAt": "2026-12-06T01:30+08:00",
+  "updatedAt": "2026-12-07T01:28+08:00",
+  "checkedAt": "2026-12-07T01:28+08:00",
   "sourceUrl": "https://afrts.forest.gov.tw/TP01_1.aspx"
 }
